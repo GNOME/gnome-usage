@@ -1,0 +1,310 @@
+# Azerbaijani translation for gnome-usage.
+# Copyright (C) 2026 gnome-usage's COPYRIGHT HOLDER
+# This file is distributed under the same license as the gnome-usage package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-usage gnome-48\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-usage/issues\n"
+"POT-Creation-Date: 2025-10-25 18:56+0000\n"
+"PO-Revision-Date: 2026-12-26 05:20+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/org.gnome.Usage.desktop.in.in:2 data/org.gnome.Usage.metainfo.xml.in.in:17 data/ui/window.ui:18 data/ui/window.ui:33
+msgid "Usage"
+msgstr "İstifadə"
+
+#: data/org.gnome.Usage.desktop.in.in:3
+msgid "A nice way to view information about use of system resources, like memory and disk space"
+msgstr "Yaddaş və disk sahəsi kimi sistem resurslarının istifadəsi haqqında məlumata baxmaq üçün gözəl üsul"
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.Usage.desktop.in.in:12
+msgid "Monitor;System;Process;CPU;Memory;Network;History;Usage;Performance;Task;Manager;"
+msgstr "Monitor;Sistem;Proses;CPU;Yaddaş;Şəbəkə;Tarixçə;İstifadə;Məhsuldarlıq;Tapşırıq;Menecer;System;Process;Memory;Network;History;Usage;Performance;Task;Manager;"
+
+#: data/org.gnome.Usage.metainfo.xml.in.in:18 data/org.gnome.Usage.metainfo.xml.in.in:20
+msgid "Usage developers"
+msgstr "“İstifadə” tərtibatçıları"
+
+#: data/org.gnome.Usage.metainfo.xml.in.in:22
+msgid "Analyse your system"
+msgstr "Sisteminizi təhlil edin"
+
+#: data/org.gnome.Usage.metainfo.xml.in.in:24
+msgid "Usage helps with simple to understand ways to analyze how the system uses its resources."
+msgstr "Usage sistemin öz resurslarından necə istifadə etdiyini təhlil etməyin sadə və anlaşıqlı yollarını təqdim edir."
+
+#: data/org.gnome.Usage.metainfo.xml.in.in:29
+msgid "Easy access to which app uses what amount of processing power or memory, helps find performance issues."
+msgstr "Hansı tətbiqin nə qədər emal gücü və ya yaddaş istifadə etdiyini asanlıqla görmək məhsuldarlıq problemlərini tapmağa kömək edir."
+
+#: data/org.gnome.Usage.metainfo.xml.in.in:33
+msgid "The storage view provides insight to simplify cleaning up unnecessary leftover files."
+msgstr "Saxlama görünüşü lazımsız qalıq faylların təmizlənməsini asanlaşdıran məlumatlar verir."
+
+#: data/org.gnome.Usage.metainfo.xml.in.in:42
+msgid "See where the processing power is going"
+msgstr "Emal gücünün hara getdiyini görün"
+
+#: data/org.gnome.Usage.metainfo.xml.in.in:46
+msgid "Understand which application is using up the memory"
+msgstr "Hansı tətbiqin yaddaşı doldurduğunu anlayın"
+
+#: data/org.gnome.Usage.metainfo.xml.in.in:50
+msgid "Find what fills the storage"
+msgstr "Yaddaş sahəsini nəyin doldurduğunu tapın"
+
+#: data/org.gnome.Usage.gschema.xml.in:5
+msgid "A list of processes which we don’t want killed"
+msgstr "Dayandırmaq istəmədiyimiz proseslərin siyahısı"
+
+#: data/org.gnome.Usage.gschema.xml.in:6
+msgid "This list is used for filtering which processes the user can’t stop."
+msgstr "Bu siyahı istifadəçinin dayandıra bilməyəcəyi prosesləri süzgəcdən keçirmək üçün istifadə olunur."
+
+#: data/org.gnome.Usage.gschema.xml.in:10
+msgid "time span (ms) of the graphs in the performance tab"
+msgstr "məhsuldarlıq vərəqəsindəki qrafiklərin vaxt aralığı (ms)"
+
+#: data/org.gnome.Usage.gschema.xml.in:11
+msgid "The time span for up to which the CPU and memory graphs in the performance tab and its sidebar go back in time in milliseconds."
+msgstr "Məhsuldarlıq vərəqəsində və onun yan panelində CPU və yaddaş qrafiklərinin əhatə etdiyi keçmiş vaxt aralığı (millisaniyə ilə)."
+
+#: data/org.gnome.Usage.gschema.xml.in:18
+msgid "interval (ms) for the performance data refresh"
+msgstr "məhsuldarlıq verilənlərinin yenilənmə intervalı (ms)"
+
+#: data/org.gnome.Usage.gschema.xml.in:19
+msgid "The interval at which the data for the performance tab are updated and displayed periodically in milliseconds."
+msgstr "Məhsuldarlıq vərəqəsi üçün verilənlərin dövri olaraq yenilənmə və göstərilmə intervalı (millisaniyə ilə)."
+
+#: data/org.gnome.Usage.gschema.xml.in:26
+msgid "minimum relative load of an app to be displayed in the performance tab"
+msgstr "tətbiqin məhsuldarlıq vərəqəsində göstərilməsi üçün minimum nisbi yüklənmə"
+
+#: data/org.gnome.Usage.gschema.xml.in:27
+msgid "The load an app has to have in total as the sum over all its processes, normalized to 1.00, to be listed in the performance tab. With 0.00, all apps are listed. With 1.00 an app is only listed if its processes fully utilise all CPU threads."
+msgstr "Tətbiqin məhsuldarlıq vərəqəsində sadalanması üçün bütün proseslərinin cəmi olaraq malik olmalı olduğu, 1.00-a normallaşdırılmış ümumi yüklənmə. 0.00 olduqda bütün tətbiqlər sadalanır. 1.00 olduqda tətbiq yalnız prosesləri bütün CPU axınlarını tam istifadə etdikdə sadalanır."
+
+#: data/org.gnome.Usage.gschema.xml.in:36
+msgid "minimum memory footprint of an app to be displayed in the performance tab"
+msgstr "tətbiqin məhsuldarlıq vərəqəsində göstərilməsi üçün minimum yaddaş istifadəsi"
+
+#: data/org.gnome.Usage.gschema.xml.in:37
+msgid "The minimum amount of memory an app has to use in total as the sum over all its processes in bytes to be listed in the performance tab."
+msgstr "Tətbiqin məhsuldarlıq vərəqəsində sadalanması üçün bütün proseslərinin cəmi olaraq istifadə etməli olduğu minimum yaddaş miqdarı (baytla)."
+
+#: data/org.gnome.Usage.gschema.xml.in:45
+msgid "Force graphs to not continuously scrolling"
+msgstr "Qrafiklərin fasiləsiz sürüşməsinin qarşısını al"
+
+#: data/org.gnome.Usage.gschema.xml.in:46
+msgid "If enabled, the performance graphs will be forced to not scroll continuously, but instead will only jump when a new data point is added. If disabled, the graphs will decide, based on power-saving mode and GTK's global animations settings, how to behave."
+msgstr "Aktivləşdirildikdə, məhsuldarlıq qrafikləri fasiləsiz sürüşmür, yalnız yeni verilən nöqtəsi əlavə olunduqda sıçrayır. Deaktivləşdirildikdə, qrafiklər enerjiyə qənaət rejiminə və GTK-nın qlobal animasiya tənzimləmələrinə əsasən necə davranacağına özü qərar verir."
+
+#: data/ui/app-dialog.ui:78
+msgid "Application is running with no visible window"
+msgstr "Tətbiq görünən pəncərə olmadan işləyir"
+
+#: data/ui/app-dialog.ui:138
+msgid "Quit App"
+msgstr "Tətbiqdən çıx"
+
+#: data/ui/app-dialog.ui:149
+msgid "Force Quit"
+msgstr "Çıxmağa məcbur et"
+
+#: data/ui/memory-speedometer.ui:33
+msgid "RAM"
+msgstr "RAM"
+
+#: data/ui/memory-speedometer.ui:47 data/ui/storage-view.ui:62 data/ui/swap-speedometer.ui:45
+msgid "Used"
+msgstr "İstifadə olunur"
+
+#: data/ui/memory-speedometer.ui:69 data/ui/storage-view.ui:68 data/ui/swap-speedometer.ui:67
+msgid "Available"
+msgstr "Əlçatan"
+
+#: data/ui/network-view.ui:28
+msgid "Last 30 Days"
+msgstr "Son 30 gün"
+
+#: data/ui/no-results-found-view.ui:28
+msgid "No results found"
+msgstr "Nəticə tapılmadı"
+
+#: data/ui/no-results-found-view.ui:40
+msgid "Try a different search"
+msgstr "Başqa axtarış sınayın"
+
+#: data/ui/process-row.ui:49
+msgid "Application is running in background"
+msgstr "Tətbiq arxa planda işləyir"
+
+#: data/ui/process-row.ui:71
+msgid "Application uses optimised game mode"
+msgstr "Tətbiq optimallaşdırılmış oyun rejimindən istifadə edir"
+
+#. Translators: This sentence is later suffixed with an application name. Example: “Quit Tuba?”
+#: data/ui/quit-process-dialog.ui:6
+msgid "Quit %s?"
+msgstr "%s tətbiqindən çıxılsın?"
+
+#: data/ui/quit-process-dialog.ui:7
+msgid "Stopping applications might come with side effects, such as data loss of unsaved work."
+msgstr "Tətbiqlərin dayandırılması saxlanılmamış işin itməsi kimi yan təsirlərə səbəb ola bilər."
+
+#: data/ui/quit-process-dialog.ui:12 src/storage/storage-actionbar.vala:52
+msgid "Cancel"
+msgstr "İmtina et"
+
+#: data/ui/quit-process-dialog.ui:13
+msgid "Quit"
+msgstr "Çıx"
+
+#: data/ui/storage-actionbar.ui:15
+msgid "Delete…"
+msgstr "Sil…"
+
+#: data/ui/storage-view.ui:44
+msgid "Home Partition"
+msgstr "Ev bölməsi"
+
+#: data/ui/swap-speedometer.ui:31
+msgid "Swap"
+msgstr "Mübadilə yaddaşı"
+
+#: data/ui/window.ui:41 data/ui/window.ui:87
+msgid "Main Menu"
+msgstr "Əsas menyu"
+
+#: data/ui/window.ui:99
+msgid "Search"
+msgstr "Axtar"
+
+#: data/ui/window.ui:118
+msgid "Search Applications…"
+msgstr "Tətbiqləri axtar…"
+
+#: data/ui/window.ui:152
+msgid "_About Usage"
+msgstr "“İstifadə” _haqqında"
+
+#: data/ui/window.ui:158
+msgid "Group system processes"
+msgstr "Sistem proseslərini qruplaşdır"
+
+#: data/ui/window.ui:164
+msgid "Show all processes"
+msgstr "Bütün prosesləri göstər"
+
+#: src/app-dialog.vala:93
+msgid "CPU"
+msgstr "CPU"
+
+#: src/app-dialog.vala:101 src/memory-view.vala:33
+msgid "Memory"
+msgstr "Yaddaş"
+
+#: src/app-item.vala:211
+msgid "System"
+msgstr "Sistem"
+
+#: src/application.vala:71
+msgid "A nice way to view information about use of system resources, like memory and disk space."
+msgstr "Yaddaş və disk sahəsi kimi sistem resurslarının istifadəsi haqqında məlumata baxmaq üçün gözəl üsul."
+
+#: src/application.vala:74
+msgid "translator-credits"
+msgstr "Ramal Rahimov <jhonaluman@gmail.com>, 2026"
+
+#: src/cpu-view.vala:33
+msgid "Processor"
+msgstr "Prosessor"
+
+#: src/network/network-interface-graph.vala:92 src/network/network-interface-graph.vala:93
+msgid "%b %e, %Y"
+msgstr "%e %b %Y"
+
+#: src/network/network-view.vala:30
+msgid "Network"
+msgstr "Şəbəkə"
+
+#: src/network/network-view.vala:76
+msgid "Wired"
+msgstr "Simli"
+
+#: src/network/network-view.vala:83
+msgid "WiFi"
+msgstr "WiFi"
+
+#: src/network/network-view.vala:90
+msgid "WiFi (Peer to Peer)"
+msgstr "WiFi (birbaşa bağlantı)"
+
+#: src/network/network-view.vala:97
+msgid "Mobile Connection"
+msgstr "Mobil bağlantı"
+
+#: src/network/network-view.vala:104
+msgid "Bluetooth Hotspot"
+msgstr "Bluetooth giriş nöqtəsi"
+
+#: src/storage/storage-actionbar.vala:42
+#, c-format
+msgid "%s selected"
+msgid_plural "%s selected"
+msgstr[0] "%s seçilib"
+msgstr[1] "%s seçilib"
+
+#: src/storage/storage-actionbar.vala:47
+msgid "Are you sure you want to permanently delete selected items?"
+msgstr "Seçilmiş elementləri birdəfəlik silmək istədiyinizə əminsiniz?"
+
+#: src/storage/storage-actionbar.vala:48
+msgid "If you delete these items, they will be permanently lost."
+msgstr "Bu elementləri silsəniz, onlar həmişəlik itəcək."
+
+#: src/storage/storage-actionbar.vala:53
+msgid "Delete"
+msgstr "Sil"
+
+#: src/storage/storage-view.vala:76
+msgid "Storage"
+msgstr "Yaddaş sahəsi"
+
+#: src/storage/storage-view.vala:248
+msgid "Operating System"
+msgstr "Əməliyyat sistemi"
+
+#: src/storage/storage-view.vala:276
+#, c-format
+msgid "%s available"
+msgid_plural "%s available"
+msgstr[0] "%s əlçatan"
+msgstr[1] "%s əlçatan"
+
+#: src/utils.vala:58
+#, c-format
+msgid "%llu B"
+msgstr "%llu B"
+
+#: src/utils.vala:63
+#, c-format
+msgid "%s/s"
+msgstr "%s/san"
+
+#: src/utils.vala:65
+#, c-format
+msgid "%llu B/s"
+msgstr "%llu B/san"
